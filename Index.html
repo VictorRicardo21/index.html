@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Trainer | Treino Presencial</title>
+  <style>
+    :root {
+      --bg: #f4f5f7;
+      --card: #ffffff;
+      --dark: #111111;
+      --muted: #6b6f76;
+      --accent: #2ecc71;
+    }
+    body {
+      margin: 0;
+      font-family: "Inter", Arial, Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--dark);
+      line-height: 1.7;
+    }
+    header {
+      background: linear-gradient(160deg, #0f0f0f, #2b2b2b);
+      color: #fff;
+      padding: 100px 20px 110px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.6rem;
+      margin-bottom: 24px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+    header p {
+      font-size: 1.15rem;
+      max-width: 720px;
+      margin: 0 auto 42px;
+      color: #d7d7d7;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      padding: 15px 36px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: transform 0.25s, box-shadow 0.25s, background 0.25s;
+      box-shadow: 0 10px 30px rgba(46,204,113,0.35);
+    }
+    .btn:hover {
+      background: #28b463;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 36px rgba(46,204,113,0.45);
+    }
+    section {
+      padding: 90px 22px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 28px;
+      letter-spacing: -0.4px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 40px;
+    }
+    .card {
+      background: var(--card);
+      padding: 40px;
+      border-radius: 22px;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.06);
+    }
+    .card p, .card li {
+      color: var(--muted);
+    }
+    .soft {
+      background: var(--card);
+      border-radius: 26px;
+      padding: 80px 40px;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.05);
+    }
+    .highlight {
+      background: linear-gradient(160deg, #111111, #262626);
+      color: #fff;
+      border-radius: 28px;
+      padding: 90px 30px;
+      text-align: center;
+    }
+    .highlight p {
+      color: #d1d1d1;
+      max-width: 720px;
+      margin: 0 auto 18px;
+    }
+    footer {
+      background: #0f0f0f;
+      color: #cfcfcf;
+      text-align: center;
+      padding: 55px 20px;
+    }
+    footer p {
+      margin: 8px 0;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 768px) {
+      header h1 { font-size: 2.1rem; }
+      section { padding: 70px 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Treinar pode ser mais leve do que você imagina</h1>
+  <p>Se você sente que falta direção, segurança ou constância, eu posso te ajudar. O treino presencial é sobre cuidado, atenção e evolução no seu tempo.</p>
+  <a class="btn" href="https://wa.me/5521988599193" target="_blank">Vamos conversar</a>
+</header>
+
+<section style="padding:50px 20px; text-align:center;">
+  <div style="max-width:720px; margin:0 auto;">
+    <video autoplay muted playsinline controls
+      style="width:100%; height:auto; border-radius:26px; box-shadow:0 20px 50px rgba(0,0,0,0.18);">
+      <source src="5a17bf5e-6b1e-448e-83e2-20396b20ae81.mp4" type="video/mp4">
+      Seu navegador não suporta vídeo HTML5.
+    </video>
+    <p style="margin-top:14px; font-size:0.9rem; color:#6b6f76;">Ative o som e entenda melhor.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Como funciona meu acompanhamento</h2>
+  <div class="grid">
+    <div class="card">
+      <p>Atendo iniciantes, pessoas que estão recomeçando, alunos mais avançados e também quem convive com dores ou lesões.</p>
+      <p>Cada pessoa chega em um momento diferente — e o treino precisa respeitar isso.</p>
+    </div>
+    <div class="card">
+      <p>Durante o acompanhamento presencial, eu observo, ajusto e adapto o treino constantemente.</p>
+      <p>O foco é segurança, evolução progressiva e constância ao longo do tempo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="highlight">
+  <h2>O que você pode esperar do acompanhamento</h2>
+  <p><strong>Cada corpo tem sua história — e o treino precisa respeitar isso.</strong></p>
+  <p>Um ambiente acolhedor, sem comparações, sem pressão excessiva e sem promessas irreais.</p>
+  <p>O acompanhamento é adaptado para iniciantes, avançados e também para quem precisa de mais cuidado por conta de dores ou lesões.</p>
+</section>
+
+<section>
+  <div class="grid">
+    <div class="card">
+      <h3>Para quem é o acompanhamento</h3>
+      <ul>
+        <li>Quem está começando</li>
+        <li>Quem quer voltar a treinar</li>
+        <li>Quem já treina, mas travou</li>
+        <li>Quem tem dores ou lesões</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Como eu trabalho</h3>
+      <ul>
+        <li>Avaliação presencial</li>
+        <li>Ajustes constantes</li>
+        <li>Segurança e progressão</li>
+        <li>Constância no seu ritmo</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <h2>Serviços</h2>
+  <p>Acompanhamento presencial individual ou em dupla e acompanhamento online totalmente adaptado ao seu objetivo.</p>
+</section>
+
+<section class="highlight">
+  <p><em>Se você chegou até aqui, já é um passo.</em></p>
+  <h2>Se fizer sentido pra você, a gente conversa</h2>
+  <p>Sem compromisso. Só uma conversa pra entender seu momento e ver se meu trabalho pode te ajudar.</p>
+  <a class="btn" href="https://wa.me/5521988599193" target="_blank">Falar comigo no WhatsApp</a>
+</section>
+
+<footer>
+  <p>Personal Trainer • Atendimento Presencial</p>
+  <p>Treino guiado. Constância real. Resultado sustentável.</p>
+</footer>
+
+</body>
+</html>
